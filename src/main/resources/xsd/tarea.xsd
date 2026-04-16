@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="tareaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="titulo" type="xs:string"/>
+                <xs:element name="descripcion" type="xs:string"/>
+                <xs:element name="completada" type="xs:boolean" minOccurs="0"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="tareaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="id" type="xs:int"/>
+                <xs:element name="titulo" type="xs:string"/>
+                <xs:element name="descripcion" type="xs:string"/>
+                <xs:element name="completada" type="xs:boolean"/>
+                <xs:element name="fechaCreacion" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="tareasResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="tarea" minOccurs="0" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="id" type="xs:int"/>
+                            <xs:element name="titulo" type="xs:string"/>
+                            <xs:element name="descripcion" type="xs:string" minOccurs="0"/>
+                            <xs:element name="completada" type="xs:boolean"/>
+                            <xs:element name="fechaCreacion" type="xs:string" minOccurs="0"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

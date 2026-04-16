@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas XML</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="app">
+    <h1>Gestor de Tareas (XML)</h1>
+
+    <section class="card">
+        <h2>Nueva tarea</h2>
+        <form id="tareaForm">
+            <label for="titulo">Titulo</label>
+            <input id="titulo" name="titulo" required maxlength="120">
+
+            <label for="descripcion">Descripcion</label>
+            <textarea id="descripcion" name="descripcion" rows="3" required maxlength="300"></textarea>
+
+            <button type="submit">Crear tarea</button>
+        </form>
+    </section>
+
+    <section class="card">
+        <div class="header-row">
+            <h2>Listado</h2>
+            <div class="actions">
+                <button id="btnRefrescar" type="button">Refrescar</button>
+                <button id="btnPendientes" type="button">Solo pendientes</button>
+                <button id="btnTodas" type="button">Todas</button>
+            </div>
+        </div>
+        <ul id="listaTareas" class="lista"></ul>
+    </section>
+
+    <footer class="credito">
+        <div class="credito-badge">Creado por Edward Antonio - SOA</div>
+        <p>Sistema XML con CRUD.</p>
+    </footer>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
