@@ -2,6 +2,10 @@
 
 Proyecto Spring Boot sencillo que implementa un gestor de tareas en XML con una arquitectura SOA básica.
 
+<p align="center">
+    <img src="image-1.png" alt="Vista del sistema" width="900" />
+</p>
+
 ## Funcionalidad
 
 El sistema permite:
